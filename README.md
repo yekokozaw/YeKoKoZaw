@@ -14,8 +14,6 @@
 
 - 💬 Ask me about **Android,Flutter,Firebase**
 
-- 📄 Know about my experiences https://docs.google.com/document/d/1bPHICdd77Jdw8AqeRQQ7Na4PFFw1NJNK2QndcJLRbUs/edit?usp=sharing
-
 🎯 Experience
 
 I now have 2 years of mobile development experience, working with Android (Kotlin/Java), Flutter, Firebase, and backend integration.
