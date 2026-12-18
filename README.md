@@ -1,33 +1,41 @@
-<h1 align="center">Ye Ko Ko Zaw</h1>
-<p align="center"><strong>Mobile Developer · Flutter & Native Android</strong></p>
-<p align="center"><a href="#selected-projects">Selected projects</a> · <a href="https://github.com/yekokozaw?tab=repositories">All repositories</a></p>
+<img width="100%" src="./assets/mobile-header.svg" alt="Ye Ko Ko Zaw — Mobile Developer · Flutter and Native Android">
 
-I build mobile apps with **Flutter and Dart** and native Android apps with **Kotlin and Java**. I have 2+ years of mobile development experience, including work at **Asia Brightway**.
+<p align="center">
+  <code>Flutter</code> <code>Dart</code> <code>Kotlin</code> <code>Java</code> <code>Firebase</code>
+</p>
 
-I enjoy working on features where the screen has to stay in sync with something happening on the device, like a printer connecting over Bluetooth or a song moving to the next track.
+I’m **Ye Ko Ko Zaw**, a mobile developer with **2+ years of experience**, including work at **Asia Brightway**. I build Flutter and native Android apps and connect them to REST APIs, Firebase services and Bluetooth devices.
 
-## Selected projects
+## Selected work
 
-### [Bluetooth Printer](https://github.com/yekokozaw/bluetooth_printer_testing)
-I built a Flutter prototype that lists paired Bluetooth devices and lets users connect to or disconnect from a printer. I use Provider to share the printer service with the settings screen.
+### 🎧 [Minimal Music Player](https://github.com/yekokozaw/minimal_music_player)
 
-[Explore the connection logic →](https://github.com/yekokozaw/bluetooth_printer_testing/blob/master/lib/bluetooth/bluetooth_service.dart)
+`Flutter`  `Provider`  `AudioPlayers`
 
-### [Minimal Music Player](https://github.com/yekokozaw/minimal_music_player)
-I built playback controls for pausing, resuming, skipping tracks and jumping to a point in a song. Separate providers manage the playlist and visual theme.
+I built controls for seeking, pausing and switching tracks. Separate providers keep playback and theme settings independent.
 
-[Explore the playlist controls →](https://github.com/yekokozaw/minimal_music_player/blob/master/lib/provider/playlist_provider.dart)
+[View playlist code ↗](https://github.com/yekokozaw/minimal_music_player/blob/master/lib/provider/playlist_provider.dart)
 
-### [Social App](https://github.com/yekokozaw/social_midea_flutter)
-I explored how Firebase Authentication, Cloud Firestore and Cloud Messaging fit together in a Flutter social app. The app initializes notifications at startup.
+---
 
-[Explore the notification setup →](https://github.com/yekokozaw/social_midea_flutter/blob/master/lib/api/noti_api.dart)
+### 🖨️ [Bluetooth Printer](https://github.com/yekokozaw/bluetooth_printer_testing)
 
-## Tools I use
+`Dart`  `Bluetooth`  `Provider`
 
-| Area | Technologies |
-| --- | --- |
-| Cross-platform apps | Flutter, Dart, Provider |
-| Native Android | Kotlin, Java |
-| Backend integration | REST APIs, Firebase Authentication, Cloud Firestore, Firebase Cloud Messaging |
-| Device features | Bluetooth, audio playback, local preferences |
+I built a prototype that lists paired devices and lets users connect or disconnect from the settings screen. A shared service manages the connection.
+
+[View Bluetooth service ↗](https://github.com/yekokozaw/bluetooth_printer_testing/blob/master/lib/bluetooth/bluetooth_service.dart)
+
+---
+
+### 💬 [Social App](https://github.com/yekokozaw/social_midea_flutter)
+
+`Firebase Auth`  `Firestore`  `Cloud Messaging`
+
+I explored sign-in, Firestore and push notifications in a Flutter social app. The app initializes Firebase and sets up notifications before opening the first screen.
+
+[View notification setup ↗](https://github.com/yekokozaw/social_midea_flutter/blob/master/lib/api/noti_api.dart)
+
+---
+
+<p align="center"><a href="https://github.com/yekokozaw?tab=repositories"><strong>Browse all repositories →</strong></a></p>
