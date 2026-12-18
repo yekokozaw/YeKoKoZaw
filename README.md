@@ -1,7 +1,7 @@
-<img width="100%" src="./assets/mobile-header.svg" alt="Ye Ko Ko Zaw — Mobile Developer · Flutter and Native Android">
+<img width="100%" src="./assets/mobile-header.svg" alt="Ye Ko Ko Zaw — Mobile Developer · Flutter, Native Android and AWS">
 
 <p align="center">
-  <code>Flutter</code> <code>Dart</code> <code>Kotlin</code> <code>Java</code> <code>Firebase</code>
+  <code>Flutter</code> <code>Dart</code> <code>Kotlin</code> <code>Java</code> <code>Firebase</code> <code>AWS</code>
 </p>
 
 I’m **Ye Ko Ko Zaw**, a mobile developer with **2+ years of experience**, including work at **Asia Brightway**. I build Flutter and native Android apps and connect them to REST APIs and Firebase services.
@@ -17,4 +17,5 @@ I’ve worked on mobile apps for **School**, **RPRO**, **PMS**, and **Farhan Mob
 | Cross-platform development | Flutter, Dart, Provider |
 | Native Android development | Kotlin, Java |
 | Backend integration | REST APIs, Firebase Authentication, Cloud Firestore |
+| Cloud platform | Amazon Web Services (AWS) |
 | Push notifications | Firebase Cloud Messaging |
