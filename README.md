@@ -1,25 +1,33 @@
-<h1 align="center">Hi there, I'm Ye Ko Ko Zaw</h1>
-<h4 align="center">I am Mobile Developer. Proficient in Kotlin, Flutter, and related technologies.</h4>
+<h1 align="center">Ye Ko Ko Zaw</h1>
+<p align="center"><strong>Mobile Developer · Flutter & Native Android</strong></p>
+<p align="center"><a href="#selected-projects">Selected projects</a> · <a href="https://github.com/yekokozaw?tab=repositories">All repositories</a></p>
 
+I build mobile apps with **Flutter and Dart** and native Android apps with **Kotlin and Java**. I have 2+ years of mobile development experience, including work at **Asia Brightway**.
 
-<img align="right" alt="Coding" width="400" src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif?cid=ecf05e47p9zb8195k3c1sj75g728jkxpmn91tul9nws7wsc1&rid=giphy.gif&ct=g">
+I enjoy working on features where the screen has to stay in sync with something happening on the device, like a printer connecting over Bluetooth or a song moving to the next track.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yekokozaw&label=Profile%20views&color=0e75b6&style=flat" alt="yekokozaw" /> </p>
+## Selected projects
 
-- 🔭 I’m currently working at Asia Brightway as a Mobile Developer.
+### [Bluetooth Printer](https://github.com/yekokozaw/bluetooth_printer_testing)
+I built a Flutter prototype that lists paired Bluetooth devices and lets users connect to or disconnect from a printer. I use Provider to share the printer service with the settings screen.
 
-- 🌱 I’m currently learning Flutter and expanding my cross-platform development skills.
+[Explore the connection logic →](https://github.com/yekokozaw/bluetooth_printer_testing/blob/master/lib/bluetooth/bluetooth_service.dart)
 
-- 👨‍💻 All of my projects are available at [[https://github.com/yekokozaw](https://github.com/yekokozaw)](https://github.com/yekokozaw?tab=repositories)
+### [Minimal Music Player](https://github.com/yekokozaw/minimal_music_player)
+I built playback controls for pausing, resuming, skipping tracks and jumping to a point in a song. Separate providers manage the playlist and visual theme.
 
-- 💬 Ask me about **Android,Flutter,Firebase**
+[Explore the playlist controls →](https://github.com/yekokozaw/minimal_music_player/blob/master/lib/provider/playlist_provider.dart)
 
-🎯 Experience
+### [Social App](https://github.com/yekokozaw/social_midea_flutter)
+I explored how Firebase Authentication, Cloud Firestore and Cloud Messaging fit together in a Flutter social app. The app initializes notifications at startup.
 
-I now have 2 years of mobile development experience, working with Android (Kotlin/Java), Flutter, Firebase, and backend integration.
+[Explore the notification setup →](https://github.com/yekokozaw/social_midea_flutter/blob/master/lib/api/noti_api.dart)
 
-<p align="left">
-</p>
+## Tools I use
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://res.cloudinary.com/practicaldev/image/fetch/s--H40ocFOu--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://res.cloudinary.com/nedy123/image/upload/v1560565889/Screenshot_2019-06-15_at_3.28.03_AM_hij9sw.png" alt="android" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://www.macworld.com/wp-content/uploads/2023/01/learn_java_on_mac.jpg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWiWY0E_du9TYa4Nd-XDhDJNjUrU6r6h31JQ&s" alt="kotlin" width="40" height="40"/> </a> </p>
+| Area | Technologies |
+| --- | --- |
+| Cross-platform apps | Flutter, Dart, Provider |
+| Native Android | Kotlin, Java |
+| Backend integration | REST APIs, Firebase Authentication, Cloud Firestore, Firebase Cloud Messaging |
+| Device features | Bluetooth, audio playback, local preferences |
