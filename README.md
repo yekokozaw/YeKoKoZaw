@@ -4,7 +4,7 @@
   <code>Flutter</code> <code>Dart</code> <code>Kotlin</code> <code>Java</code> <code>Firebase</code> <code>AWS</code>
 </p>
 
-I’m **Ye Ko Ko Zaw**, a mobile developer with **2+ years of experience**, including work at **Asia Brightway**. I build Flutter and native Android apps and connect them to REST APIs and Firebase services.
+I’m **Ye Ko Ko Zaw**, a mobile developer with **3+ years of experience**, including work at **Asia Brightway**. I build Flutter and native Android apps and connect them to REST APIs and Firebase services.
 
 ## Professional experience
 
